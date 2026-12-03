@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="night">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Browser title, search description, and link previews. -->
+    <title>Khaled Chawa — Between two horizons</title>
+    <meta name="description" content="Personal website of Khaled Chawa — LLM engineering, computer science research, AI systems, and open-source projects.">
+    <link rel="canonical" href="https://kcmnd.github.io/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Khaled Chawa">
+    <meta property="og:title" content="Khaled Chawa — Between two horizons">
+    <meta property="og:description" content="LLM engineering, computer science research, AI systems, and open-source projects.">
+    <meta property="og:url" content="https://kcmnd.github.io/">
+    <meta property="og:image" content="https://kcmnd.github.io/og-image.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Khaled Chawa, LLM engineer and computer science researcher, against a moonlit desert landscape with a white Nissan Pathfinder and a campfire.">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Khaled Chawa — Between two horizons">
+    <meta name="twitter:description" content="LLM engineering, computer science research, AI systems, and open-source projects.">
+    <meta name="twitter:image" content="https://kcmnd.github.io/og-image.png">
+    <meta name="twitter:image:alt" content="Moonlit desert dunes, a white Nissan Pathfinder and a campfire beside the name Khaled Chawa.">
+
+    <link rel="stylesheet" href="assets/site.css">
+    <script>
+      // Set the initial theme from the visitor's clock before the first paint.
+      const localHour = new Date().getHours();
+      document.documentElement.dataset.theme = localHour >= 6 && localHour < 18 ? 'day' : 'night';
+    </script>
+    <script src="assets/mindforge-trace.js" defer></script>
+    <script src="assets/spacecraft.js" defer></script>
+    <script src="assets/site.js" defer></script>
+  </head>
+
+  <body>
+    <div class="scenery" aria-hidden="true">
+      <canvas id="terrain"></canvas>
+      <canvas id="vehicle"></canvas>
+      <canvas id="motion"></canvas>
+    </div>
+
+    <header>
+      <div class="nav">
+        <a href="#home" class="mark" aria-label="Home">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M3 3h7v3H6v12h4v3H3zM21 3h-7v3h4v12h-4v3h7z" fill="#a0b9ac"/>
+            <path d="M8 15l8-6" stroke="#e5ebe8" stroke-width="2"/>
+          </svg>
+          <span>k/chawa</span>
+        </a>
+
+        <div class="nav-actions">
+          <!-- Header links are optional. Match each href to a section's id below. -->
+          <nav aria-label="Main navigation">
+            <a href="#research">Research</a>
+            <a href="#work" class="desktop-only">Work</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact" class="desktop-only">Contact</a>
+          </nav>
+          <button class="theme" id="theme" aria-label="Switch to night mode">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M20.6 15.2A8.8 8.8 0 0 1 8.8 3.4 9 9 0 1 0 20.6 15.2Z"/>
+            </svg>
+            <span>Night</span>
+          </button>
+        </div>
+      </div>
+      <div class="progress" id="progress"></div>
+    </header>
+
+    <!--
+      Edit the headings, paragraphs, and links here. To add a paper or project,
+      copy an entry in the relevant list and update its title, details, and URL.
+      To add a section, copy a section block, give it a unique id, and set its
+      data-section-label. The side shortcuts and section count update automatically.
+    -->
+    <main>
+      <section class="scene hero" id="home" data-section-label="Home">
+        <div class="wrap">
+          <h1>Khaled<span>Chawa.</span></h1>
+          <p class="subtitle">student :D</p>
+          <p class="meta">AI systems / software engineering / open source</p>
+
+          <div class="links">
+            <a class="btn primary" href="#research">Explore my work <span>↘</span></a>
+            <a class="btn" href="#about">About me <span aria-hidden="true">↘</span></a>
+            <a class="btn" href="https://github.com/kcmnd" target="_blank" rel="noopener">GitHub <span>↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene intro" id="about" data-section-label="About">
+        <div class="wrap">
+          <div class="eyebrow">01 / About</div>
+          <h2>a little <span class="accent">about me.</span></h2>
+
+          <p style="text-align: left;">
+            i'm currently studying computer science at Concordia University and working as an LLM engineering intern at Huawei's Centre for Software Excellence.
+            most of my work revolves around language models, agents, and the systems that run them. 
+          </p>
+          <p style="text-align: left;">
+            outside of work, i tend to go down rabbit holes investigating things i find interesting. i learn best by doing, so it's not uncommon 
+            for me to start a project to learn more about a specific topic, and then have that project go nowhere and end up staying private lol.
+            i've developed an appreciation for physics and maths over the years, and often find myself exploring topics in robotics, machine 
+            learning, and various fields of engineering from electrical and mechanical to nuclear. just to be clear, i am not an expert on any of  
+            those topics, in fact i'm barely a beginner :)
+          </p>
+        </div>
+      </section>
+
+      <section class="scene side" id="research" data-section-label="Research">
+        <div class="wrap">
+          <div class="copy">
+            <div class="eyebrow">02 / Research</div>
+            <h2>my research.</h2>
+            <p>my research explores language models for software engineering, agent behavior, and the cost of computation.</p>
+
+            <div class="entries">
+              <a class="entry" href="https://arxiv.org/abs/2607.27146" target="_blank" rel="noopener">
+                <strong>MindForge</strong>
+                <small>AAAI-27 · Whole-life-cycle program synthesis</small>
+                <span class="arrow">↗</span>
+              </a>
+              <a class="entry" href="https://arxiv.org/abs/2607.27167" target="_blank" rel="noopener"
+                 title="SpecFirst: Behavioral Specification Elicitation as a First-Class Step in Agent-Based Program Synthesis from Scratch">
+                <strong>SpecFirst</strong>
+                <small>arXiv preprint · Behavioral specification before code synthesis</small>
+                <span class="arrow">↗</span>
+              </a>
+              <div class="entry static">
+                <strong>Energy efficiency of code generation</strong>
+                <small>REALISE Lab · Research</small>
+              </div>
+              <div class="entry static">
+                <strong>Interactive coding agents</strong>
+                <small>Research direction · Task continuity</small>
+              </div>
+            </div>
+          </div>
+          <figure class="agent-trace" id="mindforge-trace" aria-label="MindForge agent trace">
+            <div class="trace-plot" role="img" hidden></div>
+            <figcaption>
+              <span class="trace-caption-title">FIG. 01 / AGENT TRACE</span>
+              Generated from the <a class="trace-source" href="https://huggingface.co/datasets/centre-for-swe/MindForge-27B-Training-Trajectories" target="_blank" rel="noopener">MindForge trajectory dataset</a>.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="scene side right" id="work" data-section-label="Work">
+        <div class="wrap">
+          <div class="copy">
+            <div class="eyebrow">03 / Work</div>
+            <h2>what i do.</span></h2>
+            <p>
+              a lot of my work is around training and deploying LLMs. i've worked on things 
+              like infrastructure for agents, scraping data and building environments for 
+              SFT and RL, and deploying and debugging models of various sizes on Huawei Ascend 
+              NPUs, primarily using vLLM-Ascend.
+            </p>
+
+            <div class="entries">
+              <a class="entry" href="https://centre-for-software-excellence.github.io/docs/blog/mindforge/" target="_blank" rel="noopener">
+                <strong>MindForge: Building Reproducible SWE-bench Environments at Scale</strong>
+                <small>Technical blog · Centre for Software Excellence</small>
+                <span class="arrow">↗</span>
+              </a>
+            </div>
+          </div>
+          <figure class="compute-stack" aria-label="Compute stack">
+            <div class="stack-plot" role="img" aria-label="Rotating exploded view of a silicon die, a routing layer, and a package substrate joined by vertical interconnects."></div>
+            <figcaption>
+              <span class="trace-caption-title">FIG. 02 / COMPUTE STACK</span>
+              Silicon die, routing layer, and package substrate.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="scene side" id="projects" data-section-label="Projects">
+        <div class="wrap">
+          <div class="copy">
+            <div class="eyebrow">04 / Beyond work</div>
+            <h2>things i build<br><span class="accent">out of curiosity.</span></h2>
+            <p>
+              i like building and self-hosting my own tools to solve random problems i run into. i
+              also enjoy exploring unfamiliar systems and concepts.
+            </p>
+
+            <p>
+              lately i've been learning about radar, object tracking, and data association through 
+              a small project called Vigil. i'm particularly interested in understanding the math 
+              behind some of the tracking algorithms, and also how to build realistic simulators 
+              and generate synthetic data.
+            </p>
+
+            <div class="entries">
+              <a class="entry" href="https://github.com/kcmnd/vigil" target="_blank" rel="noopener">
+                <strong>Vigil</strong>
+                <small>Multi-object tracking from noisy, simulated sensor data</small>
+                <span class="arrow">↗</span>
+              </a>
+            </div>
+          </div>
+          <figure class="spacecraft" aria-label="Spacecraft exploration">
+            <div class="spacecraft-plot" role="img" aria-label="A slowly tumbling particle spacecraft with a parabolic dish, three instrument booms, expanding radio waves, and brief thruster bursts."></div>
+            <figcaption>
+              <span class="trace-caption-title">FIG. 03 / EXPLORATION</span>
+              beyond the familiar.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="scene end" id="contact" data-section-label="Contact">
+        <div class="wrap">
+          <div class="eyebrow">05 / Elsewhere</div>
+          <h2>always something<br><span class="accent">left to explore.</span></h2>
+          <p>
+            feel free to reach out on LinkedIn or explore my work on GitHub.
+            <br>
+            and if you have any advice or suggestions for my personal projects, i'd love to hear them!
+          </p>
+          <div class="links">
+            <a class="btn primary" href="https://www.linkedin.com/in/khaledchawa/" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
+            <a class="btn" href="https://github.com/kcmnd" target="_blank" rel="noopener">GitHub <span>↗</span></a>
+            <a class="btn" href="#home">Back to the beginning <span>↑</span></a>
+          </div>
+        </div>
+        <div class="footer">
+          <span>KC / BETWEEN TWO HORIZONS</span>
+        </div>
+      </section>
+    </main>
+
+    <nav class="rail" aria-label="Section shortcuts"></nav>
+
+    <div class="land-note">
+      <div data-caption="day">
+        <b>DESERT / DAYLIGHT</b>
+        <span>A road less travelled</span>
+      </div>
+      <div data-caption="night">
+        <b>DESERT / AFTER DARK</b>
+        <span>A fire under the stars</span>
+      </div>
+    </div>
+    <div class="hud">
+      <span id="counter"></span>
+      <button id="pause" aria-label="Pause ambient animation" aria-pressed="false">Ⅱ</button>
+    </div>
+  </body>
+</html>
